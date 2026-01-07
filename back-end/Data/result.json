@@ -1,0 +1,134 @@
+[
+  {
+    "id": "1758100744425",
+    "username": "enzo2",
+    "quizId": "1757924238857",
+    "quizTitle": "MyQuiz",
+    "date": "9/17/2025, 2:19:04 PM",
+    "score": 2,
+    "total": 2,
+    "answers": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "1758100839466",
+    "username": "enzo2",
+    "quizId": "1758013649170",
+    "quizTitle": "test 1",
+    "date": "9/17/2025, 2:20:39 PM",
+    "score": 1,
+    "total": 2,
+    "answers": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "1758100997591",
+    "username": "abdullah",
+    "quizId": "1757924238857",
+    "quizTitle": "MyQuiz",
+    "date": "9/17/2025, 2:23:17 PM",
+    "score": 2,
+    "total": 2,
+    "answers": [
+      0,
+      0
+    ]
+  },
+  {
+    "username": "abdullah",
+    "quizId": "1757939417092",
+    "quizTitle": "test",
+    "date": "9/17/2025, 2:24:02 PM",
+    "score": 3,
+    "total": 3,
+    "answers": [
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "username": "aadi",
+    "quizId": "1758285209380",
+    "quizTitle": "test",
+    "date": "9/19/2025, 5:37:50 PM",
+    "score": 1,
+    "total": 1,
+    "answers": [
+      0
+    ]
+  },
+  {
+    "username": "aadi",
+    "quizId": "1758285209380",
+    "quizTitle": "test",
+    "date": "9/19/2025, 6:06:56 PM",
+    "score": 1,
+    "total": 1,
+    "answers": [
+      0
+    ]
+  },
+  {
+    "username": "aadi",
+    "quizId": "1758285209380",
+    "quizTitle": "test",
+    "date": "9/19/2025, 6:27:27 PM",
+    "score": 1,
+    "total": 1,
+    "answers": [
+      0
+    ]
+  },
+  {
+    "username": "aadi",
+    "quizId": "1757924238857",
+    "quizTitle": "MyQuiz",
+    "date": "9/19/2025, 6:27:47 PM",
+    "score": 1,
+    "total": 2,
+    "answers": [
+      1,
+      0
+    ]
+  },
+  {
+    "username": "aadi",
+    "quizId": "1757939417092",
+    "quizTitle": "test",
+    "date": "9/19/2025, 6:28:06 PM",
+    "score": 3,
+    "total": 3,
+    "answers": [
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "username": "aadi",
+    "quizId": "1758285209380",
+    "quizTitle": "test",
+    "date": "9/19/2025, 6:45:30 PM",
+    "score": 1,
+    "total": 1,
+    "answers": [
+      0
+    ]
+  },
+  {
+    "username": "aadi",
+    "quizId": "1758293354875",
+    "quizTitle": "test",
+    "date": "9/19/2025, 7:49:22 PM",
+    "score": 1,
+    "total": 1,
+    "answers": [
+      0
+    ]
+  }
+]
